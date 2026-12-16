@@ -1,6 +1,6 @@
-name = "CTAppTemplate"
-uuid = "eb604665-d64b-4d02-aa6d-8b42324a08dc"
-authors = ["Olivier Cots <olivier.cots@toulouse-inp.fr>"]
+name = "Ellipsoid"
+uuid = "5e10672d-f202-419b-bb4e-43a85df1dc9f"
+authors = ["Jean-Baptiste Caillau"]
 version = "0.1.0"
 
 [compat]

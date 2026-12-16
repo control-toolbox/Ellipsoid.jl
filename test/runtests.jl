@@ -1,9 +1,9 @@
 using Test
 using Aqua
-using CTAppTemplate
+using Ellipsoid
 
 #
-@testset verbose = true showtiming = true "CTAppTemplate tests" begin
+@testset verbose = true showtiming = true "Ellipsoid tests" begin
     for name in (:aqua, :default)
         @testset "$(name)" begin
             test_name = Symbol(:test_, name)

@@ -1,4 +1,4 @@
-module CTAppTemplate
+module Ellipsoid
 
 greet() = print("Hello World!")
 
