@@ -155,7 +155,7 @@ tc = conjugate(float(π), αs)
 conj_locus = expmap.(tc, αs)
 
 t_eq = conjugate(2.36, [0.0])[1]
-@printf("conjugate time at α = -π/2 + 0.01: %.8f (notebook: 3.35156853)\n", tc[1])
+@printf("conjugate time at α = -π/2 + 0.01: %.8f\n", tc[1])
 @printf("conjugate time along the equator:  %.8f (exact value πε: %.8f)\n", t_eq, π * ε)
 ```
 
