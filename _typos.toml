@@ -1,0 +1,6 @@
+# words of the documentation that typos takes for mistakes
+[default]
+extend-ignore-re = ["INdAM"]
+
+[default.extend-words]
+astroid = "astroid"
